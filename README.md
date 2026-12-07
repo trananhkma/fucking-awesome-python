@@ -191,6 +191,7 @@ Inspired by [fucking-awesome-go](https://github.com/hvnsweeting/fucking-awesome-
 * [:octocat: PlatformIO](https://github.com/platformio/platformio-core) - :star: 6886 :fork_and_knife: 768 - A console tool to build code with different development platforms.
 * [:octocat: pybuilder](https://github.com/pybuilder/pybuilder) - :star: 1555 :fork_and_knife: 257 - A continuous build tool written in pure Python.
 * [:earth_americas: SCons](http://www.scons.org/) - A software construction tool.
+* [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 17M+ structured CSV datasets via REST API and MCP.
 
 ## Built-in Classes Enhancement
 
